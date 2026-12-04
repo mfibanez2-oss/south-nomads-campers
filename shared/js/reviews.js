@@ -21,7 +21,7 @@ function renderCard(review) {
       <div class="review-stars">${starRow(review.rating)}</div>
       <p class="review-quote">"${review.quote}"</p>
       <div class="review-foot">
-        <strong>${review.name}, ${review.location}</strong>
+        <strong>${review.location ? `${review.name}, ${review.location}` : review.name}</strong>
         <span class="review-source">${GOOGLE_G_SVG} Google</span>
       </div>
     </a>

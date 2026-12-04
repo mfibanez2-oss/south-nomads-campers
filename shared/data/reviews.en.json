@@ -1,5 +1,85 @@
 [
   {
+    "id": "dom-australia",
+    "name": "Dom",
+    "location": "Australia",
+    "rating": 5,
+    "featured": false,
+    "quote": "We loved everything about South Nomads Campers. The camper itself was so comfortable and really easy to drive. We loved pulling up to a campsite and relaxing in the camper looking out onto the ocean after a big day of hiking. Everything was stocked up and had its own place, all items supplied. However, the best part about South Nomads Campers was dealing with Josefina, who was always in contact making sure we were ok and giving us tips on what to do and where to go. She even made us an itinerary for our trip. We were very, very happy with the customer service. There is still a lot to see in Chile and Patagonia, we are thinking of coming back for our honeymoon and if we do, we'll be renting from here!",
+    "google_url": "https://share.google/iUWH8deY2XSVHGH9v",
+    "source": "google"
+  },
+  {
+    "id": "jup-netherlands",
+    "name": "Jup",
+    "location": "Netherlands",
+    "rating": 5,
+    "featured": false,
+    "quote": "What a great company! The info accurate, they are honest and respond really fast. They make us looking forward to this trip with so much joy and trust. Now we are back and we can truly say: this company did everything to support us on our honeymoon. The car is excellent, the camper cute and all you need, and their support system makes you feel at home. We came as strangers and left as friends. Thank you!",
+    "google_url": "https://share.google/95Hz50DfJNWHnG1II",
+    "source": "google"
+  },
+  {
+    "id": "maria-sofia-chile",
+    "name": "María Sofía",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "Great experience! We went with my husband and our little baby, everything was incredible! We got to sleep on a gorgeous beach, not cold at all. The camper has everything you need, we only brought our clothes. The truck was in excellent condition, and we felt comfortable and safe. Highly recommended!",
+    "google_url": "https://share.google/hnnS3h7JdPllMB4gB",
+    "source": "google"
+  },
+  {
+    "id": "vicente",
+    "name": "Vicente",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "What an amazing experience in this camper. Very well equipped, comfortable and easy to use. Perfect for exploring southern Chile and the Carretera Austral. Josefina looked after us, she is very friendly and helped us with everything we needed. I will definitely be back!",
+    "google_url": "https://share.google/OlYGvAJuP49fI1KK0",
+    "source": "google"
+  },
+  {
+    "id": "alberto",
+    "name": "Alberto",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "What an amazing experience, we got to go really far, to quiet places with incredible views and contact with nature, animals and forests. We enjoyed it so much because the camper gave us a lot of flexibility to move around to different places without being limited by schedules or having to reach accommodation. The camper was very well equipped so we didn't have to worry about anything, and the staff's tips on places and things to do were key. 100% recommended!",
+    "google_url": "https://share.google/6Fu1VELPIGZc86DBy",
+    "source": "google"
+  },
+  {
+    "id": "teresita-chile",
+    "name": "Teresita",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "Incredible experience with the camper. We went to Carelmapu with my husband and took the chance to explore the area. It was a very comfortable experience because the camper is equipped with everything you need. Rodrigo and Jose are very kind, they answered all our questions and were ready to help with whatever we needed. Highly recommended, it let us get to know the area and be in touch with nature for a weekend without making the trip complicated. It is also a great choice for longer trips.",
+    "google_url": "https://share.google/3hrbPL7tS4jVlSDMs",
+    "source": "google"
+  },
+  {
+    "id": "francisco-chile",
+    "name": "Francisco",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "Excellent experience with South Nomads! We went to Puelo in a 4x4 camper, which was ideal because there is a lot of dirt road to get there and the camper ran perfectly. We even drove onto the beach. Inside it is very comfortable, with full heating, chairs, tables and spotless mattresses, no cold at all at night, very well insulated. We went with our 8-month-old baby and it was perfect. The owners, Jose and Rodrigo, are very kind and handed us the camper spotless. Very attentive to everything we needed. Highly recommended!",
+    "google_url": "https://share.google/ozg9JhGbDixCpWezH",
+    "source": "google"
+  },
+  {
+    "id": "vaslov",
+    "name": "Vaslov",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "Amazing experience! Rodrigo was incredibly attentive and always available to help with any questions. The camper was in excellent condition and had everything we needed. Highly recommended!",
+    "google_url": "https://share.google/MKP2wcP8cXBSKGamU",
+    "source": "google"
+  },
+  {
     "id": "leonie-austria",
     "name": "Leonie",
     "location": "Austria",

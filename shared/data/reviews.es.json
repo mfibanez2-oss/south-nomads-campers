@@ -1,5 +1,85 @@
 [
   {
+    "id": "dom-australia",
+    "name": "Dom",
+    "location": "Australia",
+    "rating": 5,
+    "featured": false,
+    "quote": "Nos encantó todo de South Nomads Campers. La camper era comodísima y muy fácil de manejar. Nos encantaba llegar a un camping y relajarnos en la camper mirando el mar después de un largo día de senderismo. Todo estaba bien equipado y cada cosa tenía su lugar, con todos los artículos incluidos. Sin embargo, lo mejor de South Nomads Campers fue tratar con Josefina, que siempre estuvo en contacto para asegurarse de que estuviéramos bien y nos dio consejos sobre qué hacer y adónde ir. Incluso nos armó un itinerario para el viaje. Quedamos muy, muy contentos con la atención al cliente. Todavía hay mucho por ver en Chile y la Patagonia, estamos pensando en volver para nuestra luna de miel y, si lo hacemos, ¡arrendaremos aquí!",
+    "google_url": "https://share.google/iUWH8deY2XSVHGH9v",
+    "source": "google"
+  },
+  {
+    "id": "jup-netherlands",
+    "name": "Jup",
+    "location": "Países Bajos",
+    "rating": 5,
+    "featured": false,
+    "quote": "¡Qué gran empresa! La información es precisa, son honestos y responden muy rápido. Nos hicieron esperar este viaje con mucha ilusión y confianza. Ahora que volvimos, podemos decir con total sinceridad: esta empresa hizo todo lo posible por apoyarnos en nuestra luna de miel. La camioneta es excelente, la camper es preciosa y tiene todo lo necesario, y su sistema de apoyo te hace sentir como en casa. Llegamos como desconocidos y nos fuimos como amigos. ¡Gracias!",
+    "google_url": "https://share.google/95Hz50DfJNWHnG1II",
+    "source": "google"
+  },
+  {
+    "id": "maria-sofia-chile",
+    "name": "María Sofía",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "¡Buenísima experiencia! Fuimos con mi marido y guagua chica, ¡increíble todo! Pudimos dormir en una playa exquisita, cero frío. La camper tiene todo lo necesario, solo llevamos nuestra ropa. La camioneta estaba en excelente estado, fuimos muy cómodos y seguros. ¡Muy recomendable!",
+    "google_url": "https://share.google/hnnS3h7JdPllMB4gB",
+    "source": "google"
+  },
+  {
+    "id": "vicente",
+    "name": "Vicente",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "Tremenda experiencia en esta camper. Muy equipada, cómoda y fácil de usar. Ideal para recorrer el sur de Chile y la Carretera Austral. Nos atendió Josefina, que es muy simpática y nos ayudó con todo lo que necesitamos. ¡Repetiré sin dudas!",
+    "google_url": "https://share.google/OlYGvAJuP49fI1KK0",
+    "source": "google"
+  },
+  {
+    "id": "alberto",
+    "name": "Alberto",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "Tremenda experiencia, pudimos llegar muy lejos, a lugares tranquilos, con vistas increíbles y contacto con la naturaleza, animales y bosques. Disfrutamos mucho, porque la camper nos dio mucha flexibilidad para movernos a distintos lugares sin tener que limitarnos por restricciones horarias por tener que llegar a un alojamiento. La camper estaba muy bien equipada así que no tuvimos que preocuparnos de nada, y los tips del staff sobre lugares y panoramas fueron clave. ¡100% recomendado!",
+    "google_url": "https://share.google/6Fu1VELPIGZc86DBy",
+    "source": "google"
+  },
+  {
+    "id": "teresita-chile",
+    "name": "Teresita",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "Increíble experiencia con la casa camper. Nos fuimos con mi marido a Carelmapu y aprovechamos de pasear y conocer la zona. Fue una experiencia muy confortable por las instalaciones de la camper que están equipadas con todo lo necesario. Rodrigo y Jose son muy amables y respondieron todas nuestras preguntas, dispuestos para ayudarnos en lo que fuera necesario. Experiencia recomendadísima, nos permitió conocer la zona y estar en contacto con la naturaleza durante un fin de semana sin transformar el paseo en algo complicado. De todas formas, muy recomendable también para paseos más largos.",
+    "google_url": "https://share.google/3hrbPL7tS4jVlSDMs",
+    "source": "google"
+  },
+  {
+    "id": "francisco-chile",
+    "name": "Francisco",
+    "location": "Chile",
+    "rating": 5,
+    "featured": false,
+    "quote": "¡Excelente experiencia con South Nomads! Fuimos a Puelo en una camper 4x4, que fue ideal porque tiene harto camino de tierra para llegar y la camper anduvo perfecto. Incluso nos metimos a la playa. Por dentro muy cómoda, full calefacción, sillas, mesas, colchones impecables, por la noche cero frío, muy bien aislada. Fuimos con nuestra guagua de 8 meses y estuvo perfecto. Los dueños, la Jose y Rodrigo, son muy amables y nos entregaron la camper impecable. Muy atentos a todo lo que necesitáramos. ¡Full recomendado!",
+    "google_url": "https://share.google/ozg9JhGbDixCpWezH",
+    "source": "google"
+  },
+  {
+    "id": "vaslov",
+    "name": "Vaslov",
+    "location": "",
+    "rating": 5,
+    "featured": false,
+    "quote": "¡Una experiencia increíble! Rodrigo fue increíblemente atento y siempre estuvo disponible para ayudarnos con cualquier duda. La camper estaba en excelentes condiciones y tenía todo lo que necesitábamos. ¡Muy recomendable!",
+    "google_url": "https://share.google/MKP2wcP8cXBSKGamU",
+    "source": "google"
+  },
+  {
     "id": "leonie-austria",
     "name": "Leonie",
     "location": "Austria",
