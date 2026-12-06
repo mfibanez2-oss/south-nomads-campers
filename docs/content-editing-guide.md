@@ -67,6 +67,11 @@ Processing before a photo is published (resize to 1600 px, strip EXIF/GPS, renam
 with SEO keywords) is done per photo; only the processed copy is committed and the
 original stays in the drop box.
 
+**Apply the EXIF orientation before stripping the EXIF.** Phone cameras often store
+a sideways image plus a "rotate me" tag. Removing the metadata without first calling
+`ImageOps.exif_transpose(im)` throws that tag away and the photo ships rotated 90
+degrees. This has already caught one upload.
+
 **Never reuse a photo across pages.** Before publishing one, check it is not already
 used elsewhere: `grep -rl "nombre-del-archivo.jpg" --include=*.html .`
 Note that `nomads-l/interior-4.jpg` was republished in the November blog post as
