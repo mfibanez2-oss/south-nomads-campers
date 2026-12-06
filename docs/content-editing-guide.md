@@ -9,6 +9,8 @@ Edit `shared/data/pricing.json`. It's shared by both languages and both camper p
 - `models.<model>.rates.high/mid/low.over_threshold_clp_per_day` — price per day for trips of 15+ days.
 - `deposit_percent` — currently `0.5` (50%).
 
+**Also update the price line in `llms.txt`** (root of the site, the "Pricing" bullet) so AI assistants quote current rates, and the `priceRange` on the homepages if the cheapest or dearest rate changes.
+
 **If the booking engine (see below) is live, also update `south-nomads-booking-api/src/data/pricing.snapshot.json`** with the same values and redeploy the Worker (`npm run deploy` in that repo) — the Worker keeps its own copy so it never has to trust a client-submitted price, and it does not read this file automatically.
 
 ## Change a pickup/drop-off hub fee
@@ -35,11 +37,40 @@ Edit **both** `shared/data/reviews.en.json` and `shared/data/reviews.es.json`. U
 - `google_url` — the reviewer's personal Google Maps link if you have one (copy the "share" link from the review in your Google Business Profile). Leave it as the business's general Google listing URL if you don't have a per-review link yet.
 - `featured: true` shows the review on the homepage as well as the full reviews page.
 
+After editing reviews, run `python tools/sync-business-schema.py` to refresh the star rating and review markup (JSON-LD) on the homepages and reviews pages. Update the review count in `llms.txt` too.
+
 ## Add or edit an FAQ
 Edit `shared/data/faq.en.json` and `shared/data/faq.es.json`. Each entry is `{ "q": "...", "a": "..." }` inside a category. The `a` field accepts simple HTML (`<p>`, `<ul><li>`, `<strong>`).
 
 ## Add a photo
 Drop the image into the matching folder under `shared/img/` (`nomads-l/`, `nomads-m/`, `lifestyle/`, `patagonia/`) and reference it with an `<img src="/shared/img/...">` tag on the page you want it on.
+
+Always give the tag the image's **real** pixel dimensions in `width` and `height`.
+Wrong numbers used to stretch the heroes by up to 19%; `base.css` now forces
+`height:auto`, which protects the aspect ratio, but correct numbers still prevent
+layout shift (a Core Web Vitals factor).
+
+## Where to put NEW photos (raw, unprocessed)
+This repository is **public**, so raw photos never go loose into `shared/img/lifestyle/`:
+an arbitrary filename like `DSC_0045.jpg` is not covered by `.gitignore` and a
+`git add -A` would publish it, GPS metadata included.
+
+Two safe drop boxes, both already set up:
+
+- **At the computer:** `shared/img/lifestyle/_originales/`
+  Any filename, any format (HEIC and video included). The whole folder is
+  gitignored, so nothing in it can be committed by accident. See `LEEME.txt` inside.
+- **From the phone:** Drive > `02. Banco de Imagenes` > `04. Fotos sitio web` >
+  `Blog - fotos nuevas sin usar` (id `160v-ph0J0G3vSrkwT8_iyAcOCfpCWkna`).
+
+Processing before a photo is published (resize to 1600 px, strip EXIF/GPS, rename
+with SEO keywords) is done per photo; only the processed copy is committed and the
+original stays in the drop box.
+
+**Never reuse a photo across pages.** Before publishing one, check it is not already
+used elsewhere: `grep -rl "nombre-del-archivo.jpg" --include=*.html .`
+Note that `nomads-l/interior-4.jpg` was republished in the November blog post as
+`lavaplatos-y-agua-en-camper.jpg`, so it must not be added to the camper page.
 
 ## Add or edit a blog post
 
